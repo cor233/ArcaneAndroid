@@ -1,11 +1,11 @@
 {
   "packageName": "com.arcane.android",
   "abi": "arm64-v8a",
-  "versionCode": 230,
-  "versionName": "1.0.58-beta.9",
-  "apkUrl": "https://github.com/piaoyizy/ArcaneAndroid-Releases/releases/download/android-230/Arcane-arm64.apk",
-  "sha256": "d535a1e6d2324e8556e4a76fe16413c430222169095b56a4dd6ebd19c16e1d48",
-  "sizeBytes": 83452137,
-  "notes": "- 修复 LogVar 更新时旧文件校验失败的问题\n",
+  "versionCode": 232,
+  "versionName": "1.0.59-beta.1",
+  "apkUrl": "https://github.com/piaoyizy/ArcaneAndroid-Releases/releases/download/android-232/Arcane-arm64.apk",
+  "sha256": "8e57e5366d56c88dda9a7960facdb345e0615be4193ae38634518c498b6fd7b7",
+  "sizeBytes": 83454121,
+  "notes": "- 直播相关功能优化\n",
   "channel": "beta"
 }
