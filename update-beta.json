@@ -1,11 +1,11 @@
 {
   "packageName": "com.arcane.android",
   "abi": "arm64-v8a",
-  "versionCode": 232,
-  "versionName": "1.0.59-beta.1",
-  "apkUrl": "https://github.com/piaoyizy/ArcaneAndroid-Releases/releases/download/android-232/Arcane-arm64.apk",
-  "sha256": "8e57e5366d56c88dda9a7960facdb345e0615be4193ae38634518c498b6fd7b7",
-  "sizeBytes": 83454121,
-  "notes": "- 直播相关功能优化\n",
+  "versionCode": 233,
+  "versionName": "1.0.59-beta.2",
+  "apkUrl": "https://github.com/piaoyizy/ArcaneAndroid-Releases/releases/download/android-233/Arcane-arm64.apk",
+  "sha256": "6724655718001e6a42b4bcfbefc7f450fc83a2139cf6ab60ea17460ada5772d1",
+  "sizeBytes": 83464721,
+  "notes": "- 直播相关功能优化，内置咪咕直播。\n",
   "channel": "beta"
 }
