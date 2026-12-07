@@ -1,11 +1,11 @@
 {
   "packageName": "com.arcane.android",
   "abi": "arm64-v8a",
-  "versionCode": 254,
-  "versionName": "1.0.60-beta.10",
-  "apkUrl": "https://github.com/piaoyizy/ArcaneAndroid-Releases/releases/download/android-254/Arcane-arm64.apk",
-  "sha256": "b8034e94ca4df7a99875e379a331f1f6c3d3bc7a8f2615b1f778c66cf94980da",
-  "sizeBytes": 83484597,
+  "versionCode": 255,
+  "versionName": "1.0.60-beta.11",
+  "apkUrl": "https://github.com/piaoyizy/ArcaneAndroid-Releases/releases/download/android-255/Arcane-arm64.apk",
+  "sha256": "cc401ce4a048c8c2d8eefcdb2e3193ccb42f7bab2df22b8f85c657e0d65cca4c",
+  "sizeBytes": 83488897,
   "notes": "- 感谢宝宝巴士。\n",
   "channel": "beta"
 }
