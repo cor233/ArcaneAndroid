@@ -1,11 +1,11 @@
 {
   "packageName": "com.arcane.android",
   "abi": "arm64-v8a",
-  "versionCode": 261,
-  "versionName": "1.0.60-beta.17",
-  "apkUrl": "https://github.com/piaoyizy/ArcaneAndroid-Releases/releases/download/android-261/Arcane-arm64.apk",
-  "sha256": "f5fbdf07b14472df37986429f756b6800537c64e58fee5b5a2ee69aa28839b09",
-  "sizeBytes": 83528837,
+  "versionCode": 262,
+  "versionName": "1.0.60-beta.18",
+  "apkUrl": "https://github.com/piaoyizy/ArcaneAndroid-Releases/releases/download/android-262/Arcane-arm64.apk",
+  "sha256": "8d9af35ef1f4b2f41b5dcc2e40a360bef4b397a662a0e57ed4e96999f78a2be2",
+  "sizeBytes": 83528589,
   "notes": "- 感谢宝宝巴士。修改横屏pad布局。\n",
   "channel": "beta"
 }
